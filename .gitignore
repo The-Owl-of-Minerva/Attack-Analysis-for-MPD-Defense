@@ -1,0 +1,77 @@
+# =========================
+# Model / Checkpoints
+# =========================
+*.pth
+*.pt
+*.ckpt
+ckpt/
+checkpoint/
+checkpoints/
+
+# =========================
+# Experimental Results
+# =========================
+results/
+results_*/
+output/
+outputs/
+logs/
+log/
+*.csv
+*.xlsx
+*.xls
+
+# =========================
+# Images / Visualization
+# =========================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+
+# =========================
+# Dataset
+# =========================
+data/
+dataset/
+datasets/
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# =========================
+# Conda / Virtual Env
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
