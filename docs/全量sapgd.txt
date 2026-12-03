@@ -1,0 +1,20 @@
+python .\evaluate_apgd_sapgd_visual.py `
+  --manifest .\checkpoints.json `
+  --dataset cifar10 `
+  --data_dir .\data `
+  --device_ids 0 `
+  --time_step 4 `
+  --node_type LIF `
+  --encoder dir `
+  --wrn_widen_factor 4 `
+  --batch_size 32 `
+  --epsilon 8 `
+  --steps 100 `
+  --restarts 1 `
+  --loss ce `
+  --apgd_atan_alpha 12 `
+  --sapgd_atan_alpha 16 `
+  --attacks apgd sapgd `
+  --max_batches -1 `
+  --visual_samples 10 `
+  --out_dir .\results_APGD_SAPGD_ALL4

@@ -1,0 +1,36 @@
+{
+  "experiments": [
+    {
+      "name": "VGG11_MPD_noAT",
+      "network": "VGG11",
+      "training": "noAT",
+      "checkpoint": "./ckpt/cifar10/VGG11/VGG11_MPD_PAPER/weight_c.pth",
+      "method": "mpd_sgr",
+      "notes": "MPD-SGR without adversarial training"
+    },
+    {
+      "name": "WRN16_MPD_noAT",
+      "network": "WRN16",
+      "training": "noAT",
+      "checkpoint": "./ckpt/cifar10/WRN16/WRN16_MPD_PAPER/weight_c.pth",
+      "method": "mpd_sgr",
+      "notes": "MPD-SGR without adversarial training"
+    },
+    {
+      "name": "VGG11_MPD_AT",
+      "network": "VGG11",
+      "training": "AT",
+      "checkpoint": "./ckpt/cifar10/VGG11/VGG11_MPD_AT_PAPER_EPS2_K2_A1/weight_c.pth",
+      "method": "mpd_sgr",
+      "notes": "MPD-SGR with paper-aligned PGD adversarial training"
+    },
+    {
+      "name": "WRN16_MPD_AT",
+      "network": "WRN16",
+      "training": "AT",
+      "checkpoint": "./ckpt/cifar10/WRN16/WRN16_MPD_AT_PAPER_EPS2_K2_A1/weight_c.pth",
+      "method": "mpd_sgr",
+      "notes": "MPD-SGR with paper-aligned PGD adversarial training"
+    }
+  ]
+}

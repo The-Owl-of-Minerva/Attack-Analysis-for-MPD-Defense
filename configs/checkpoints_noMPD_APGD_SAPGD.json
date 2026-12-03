@@ -1,0 +1,32 @@
+{
+  "experiments": [
+    {
+      "name": "VGG11_noMPD_noAT",
+      "network": "VGG11",
+      "training": "noAT",
+      "method": "noMPD",
+      "checkpoint": "./ckpt/cifar10/VGG11/VGG11_noMPD_PAPER/weight_c.pth"
+    },
+    {
+      "name": "WRN16_noMPD_noAT",
+      "network": "WRN16",
+      "training": "noAT",
+      "method": "noMPD",
+      "checkpoint": "./ckpt/cifar10/WRN16/WRN16_noMPD_PAPER/weight_c.pth"
+    },
+    {
+      "name": "VGG11_noMPD_AT",
+      "network": "VGG11",
+      "training": "AT",
+      "method": "noMPD",
+      "checkpoint": "./ckpt/cifar10/VGG11/VGG11_noMPD_AT_PAPER_EPS2_K2_A1/weight_c.pth"
+    },
+    {
+      "name": "WRN16_noMPD_AT",
+      "network": "WRN16",
+      "training": "AT",
+      "method": "noMPD",
+      "checkpoint": "./ckpt/cifar10/WRN16/WRN16_noMPD_AT_PAPER_EPS2_K2_A1/weight_c.pth"
+    }
+  ]
+}

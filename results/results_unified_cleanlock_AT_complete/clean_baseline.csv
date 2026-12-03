@@ -1,0 +1,4 @@
+experiment,method,network,training,checkpoint,batch_size,n,clean_correct,clean_acc
+VGG11_MPD_noAT,mpd_sgr,VGG11,noAT,./ckpt/cifar10/VGG11/VGG11_MPD_PAPER/weight_c.pth,8,10000,7246,0.7246
+WRN16_MPD_noAT,mpd_sgr,WRN16,noAT,./ckpt/cifar10/WRN16/WRN16_MPD_PAPER/weight_c.pth,8,10000,9282,0.9282
+VGG11_MPD_AT,mpd_sgr,VGG11,AT,./ckpt/cifar10/VGG11/VGG11_MPD_AT_PAPER_EPS2_K2_A1/weight_c.pth,8,10000,1000,0.1

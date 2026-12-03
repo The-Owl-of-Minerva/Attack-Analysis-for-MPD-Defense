@@ -1,0 +1,86 @@
+# =========================
+# Model / Checkpoints（权重不入库）
+# =========================
+*.pth
+*.pt
+*.ckpt
+ckpt/
+checkpoint/
+checkpoints/
+
+# =========================
+# Dataset（数据集不入库）
+# =========================
+data/
+dataset/
+datasets/
+
+# =========================
+# Archives / 运行快照（大文件不入库）
+# =========================
+archive/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# =========================
+# Experimental Results
+# 保留汇总结论（summary*.csv/md、clean_baseline.csv 等）入库；
+# 排除逐批原始数据、可视化图片与日志等大文件。
+# =========================
+results/**/partial_batches.csv
+results/**/visuals/
+results/**/*.png
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.npz
+results/**/*.npy
+results/**/*.log
+output/
+outputs/
+logs/
+log/
+
+# =========================
+# Images / Visualization（根目录散图不入库）
+# =========================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+figures/
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.check
+.ipynb_checkpoints/
+
+# =========================
+# Conda / Virtual Env
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

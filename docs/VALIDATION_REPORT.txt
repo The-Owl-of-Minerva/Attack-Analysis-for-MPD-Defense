@@ -1,0 +1,22 @@
+Static validation performed in the build environment
+====================================================
+
+1. Python syntax compilation passed for all .py files.
+2. A lightweight BrainCog API stub was used to instantiate both new models.
+3. VGG11 structural test:
+   - MyBaseNode layers: 10
+   - tdBN layers: 8
+   - parameters: 61,374,056
+   - output shape for B=1,T=4: (1,4,10)
+   - MPD valid/candidate layers: 10/10
+4. WRN16 structural test:
+   - architecture: WRN-16-4
+   - MyBaseNode layers: 13
+   - tdBN layers: 13
+   - parameters: 2,748,929
+   - output shape for B=1,T=4: (1,4,10)
+   - MPD valid/candidate layers: 13/13
+
+Limit: the build environment does not have the real BrainCog package or the
+user's CUDA runtime. Run smoke_test_two_models.ps1 in the target environment
+before starting 300 epochs.

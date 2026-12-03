@@ -1,0 +1,12 @@
+{
+  "experiments": [
+    {
+      "name": "WRN16_MPD_AT",
+      "network": "WRN16",
+      "training": "AT",
+      "checkpoint": "./ckpt/cifar10/WRN16/WRN16_MPD_AT_PAPER_EPS2_K2_A1/weight_c.pth",
+      "method": "mpd_sgr",
+      "notes": "MPD-SGR with paper-aligned PGD adversarial training; dedicated RTX 5090 evaluation"
+    }
+  ]
+}
